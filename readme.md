@@ -4,12 +4,12 @@ A lightweight Scrum management system built with C# and .NET, designed to help s
 
 ## 🎯 Project Overview
 
-This application provides a comprehensive digital solution for managing Scrum-based software development projects. It implements a three-tier MVC architecture with a SQL database backend, enabling teams to track user stories, manage tasks, monitor sprint progress, and generate detailed project reports.
+This application provides a comprehensive digital solution for managing Scrum based software development projects. It implements a three-tier MVC architecture with a SQL database backend, enabling teams to track user stories, manage tasks, monitor sprint progress, and generate detailed project reports.
 
 ## ✨ Key Features
 
 ### Core Functionality
-- **Multi-Project Management**: Handle multiple projects simultaneously with easy switching between them
+- **Multi Project Management**: Handle multiple projects simultaneously with easy switching between them
 - **User Story Tracking**: Manage user stories through their complete lifecycle (Backlog → Sprint → Done)
 - **Task Management**: Create, assign, and track individual tasks with detailed parameters
 - **Team Collaboration**: Link team members to projects and assign them to specific tasks
@@ -190,7 +190,7 @@ dotnet test
 
 **Developer**: Sayeed Anwar  
 **Institution**: LAB university of Applied Sciences 
-**Course**: Agile Software Development  
+**Course**: Agile Application Development Project
 **Semester**: Spring 2025
 
 ## 📈 Sprint Tracking
